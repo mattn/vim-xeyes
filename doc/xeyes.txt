@@ -26,10 +26,11 @@ COMMANDS					*xeyes-commands*
 OPTIONS						*xeyes-options*
 
 						*g:xeyes_autostart*
-g:xeyes_autostart	When set to 1 before the plugin loads, the eyes are
-			shown automatically on |VimEnter|.  Default: 0 (off).
+g:xeyes_autostart	The eyes are shown automatically on |VimEnter| by
+			default.  Set this to 0 before the plugin loads to
+			disable it and start manually.  Default: 1 (on).
 >
-	let g:xeyes_autostart = 1
+	let g:xeyes_autostart = 0
 <
 ==============================================================================
 FUNCTIONS					*xeyes-functions*

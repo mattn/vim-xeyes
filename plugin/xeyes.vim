@@ -10,8 +10,8 @@ command! XeyesStart  call xeyes#start()
 command! XeyesStop   call xeyes#stop()
 command! XeyesToggle call xeyes#toggle()
 
-" Set g:xeyes_autostart = 1 to show the eyes automatically on startup.
-if get(g:, 'xeyes_autostart', 0)
+" Set g:xeyes_autostart = 0 to disable showing the eyes automatically.
+if get(g:, 'xeyes_autostart', 1)
   augroup XeyesAutostart
     autocmd!
     autocmd VimEnter * call xeyes#start()
