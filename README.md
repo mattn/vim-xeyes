@@ -4,7 +4,7 @@ A tiny [xeyes](https://en.wikipedia.org/wiki/Xeyes) clone for Vim. Two eyes
 live in a popup window and follow your cursor around the screen, rendered as a
 real RGBA image, not text art.
 
-![demo](https://github.com/mattn/vim-xeyes/assets/demo.gif)
+https://github.com/user-attachments/assets/eccff25e-4524-48e8-b00f-5c877f80787c
 
 ## Requirements
 
