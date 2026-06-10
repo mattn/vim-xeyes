@@ -23,6 +23,15 @@ COMMANDS					*xeyes-commands*
 :XeyesToggle	Toggle the eyes popup on or off.
 
 ==============================================================================
+OPTIONS						*xeyes-options*
+
+						*g:xeyes_autostart*
+g:xeyes_autostart	When set to 1 before the plugin loads, the eyes are
+			shown automatically on |VimEnter|.  Default: 0 (off).
+>
+	let g:xeyes_autostart = 1
+<
+==============================================================================
 FUNCTIONS					*xeyes-functions*
 
 xeyes#start()		Same as |:XeyesStart|.

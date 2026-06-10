@@ -28,6 +28,12 @@ The pupils chase the cursor and keep tracking correctly even when you move
 between split windows, because the gaze is computed from absolute screen
 coordinates (`screenrow()` / `screencol()`).
 
+To show the eyes automatically on startup, set this before the plugin loads:
+
+```vim
+let g:xeyes_autostart = 1
+```
+
 ## Installation
 
 With [vim-plug](https://github.com/junegunn/vim-plug):
