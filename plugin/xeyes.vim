@@ -1,0 +1,11 @@
+" vim-xeyes: xeyes-style eyes in a popup image that follow the cursor.
+" Requires Vim with the popup "image" attribute (patch 9.2.0612 or later).
+
+if exists('g:loaded_xeyes')
+  finish
+endif
+let g:loaded_xeyes = 1
+
+command! XeyesStart  call xeyes#start()
+command! XeyesStop   call xeyes#stop()
+command! XeyesToggle call xeyes#toggle()
